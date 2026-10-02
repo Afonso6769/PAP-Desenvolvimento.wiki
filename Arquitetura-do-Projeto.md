@@ -1,0 +1,1 @@
+Documentação da arquitetura e estrutura do projeto de gestão de tarefas.
